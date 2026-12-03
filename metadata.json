@@ -1,0 +1,6 @@
+{
+  "name": "NOVA BÂT CONSTRUCTION",
+  "description": "Entreprise Bâtiment Tous Corps d'État (TCE) à Boumerdès, Algérie : construction, rénovation, résine époxy, faux plafonds, peinture, étanchéité et aménagement professionnel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
